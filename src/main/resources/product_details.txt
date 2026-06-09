@@ -1,0 +1,29 @@
+Title: "Wireless Bluetooth Earbuds"
+Description: High-fidelity stereo sound with deep bass. Ergonomic design for comfortable wear. Includes portable charging case.
+Price: $45.99
+Category: Electronics
+Features: Bluetooth 5.0, 20-hour battery life, Sweatproof, Touch Controls
+
+Title: "Stainless Steel Water Bottle (750ml)"
+Description: Double-walled vacuum insulation keeps drinks cold for 24 hours or hot for 12 hours. Leak-proof lid. BPA-free.
+Price: $19.50
+Category: Home & Kitchen
+Features: Food-grade stainless steel, Condensation-free, Wide mouth opening, Various colors available
+
+Title: "Yoga Mat with Carrying Strap"
+Description: Non-slip surface provides excellent grip for yoga, pilates, and floor exercises. Lightweight and durable.
+Price: $29.99
+Category: Sports & Outdoors
+Features: 6mm thickness, Eco-friendly TPE material, Easy to clean, Includes shoulder strap
+
+Title: "Laptop Stand Adjustable"
+Description: Ergonomic aluminum laptop stand with adjustable height and angle. Compatible with all laptops.
+Price: $35.00
+Category: Electronics
+Features: Foldable, Heat dissipation, Anti-slip pads, Supports up to 17 inch laptops
+
+Title: "Organic Green Tea (100 bags)"
+Description: Premium organic green tea sourced from the mountains. Rich in antioxidants and natural flavor.
+Price: $12.99
+Category: Food & Beverages
+Features: USDA Organic, Caffeine-free option, Individually wrapped, No artificial flavors
